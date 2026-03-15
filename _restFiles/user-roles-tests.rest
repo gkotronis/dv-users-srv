@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:8000/api
+@contentType = application/json
+
+### ----------------------------------------
+### CREATE USER ROLE MAPPING
+### ----------------------------------------
+POST {{baseUrl}}/user-roles/create
+Content-Type: {{contentType}}
+
+{
+  "dv_user_id": 1,
+  "dv_role_id": 1
+}
+
+### ----------------------------------------
+### LIST USER ROLE MAPPINGS
+### ----------------------------------------
+POST {{baseUrl}}/user-roles/list
+Content-Type: {{contentType}}
+
+{}
+
+### ----------------------------------------
+### GET USER ROLE MAPPING BY ID
+### ----------------------------------------
+GET {{baseUrl}}/user-roles/1
+Content-Type: {{contentType}}
+
+### ----------------------------------------
+### UPDATE USER ROLE MAPPING
+### ----------------------------------------
+POST {{baseUrl}}/user-roles/update/1
+Content-Type: {{contentType}}
+
+{
+  "dv_user_id": 1,
+  "dv_role_id": 2
+}
+
+### ----------------------------------------
+### DELETE USER ROLE MAPPING
+### ----------------------------------------
+POST {{baseUrl}}/user-roles/delete/1
+Content-Type: {{contentType}}
+
+{}

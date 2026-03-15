@@ -1,0 +1,45 @@
+@baseUrl = http://localhost:8000/api
+@contentType = application/json
+
+
+### ----------------------------------------
+### CREATE USER
+### ----------------------------------------
+POST {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+{
+  "name": "Jason Doe",
+  "username": "jason",
+  "password": "123456",
+  "email": "jason@test.com"
+}
+
+### ----------------------------------------
+### LIST USERS
+### ----------------------------------------
+GET {{baseUrl}}/users
+Content-Type: {{contentType}}
+
+### ----------------------------------------
+### GET USER BY ID
+### ----------------------------------------
+GET {{baseUrl}}/users/1
+Content-Type: {{contentType}}
+
+### ----------------------------------------
+### UPDATE USER
+### ----------------------------------------
+PUT {{baseUrl}}/users/1
+Content-Type: {{contentType}}
+
+{
+  "name": "John Updated",
+  "email": "john_updated@test.com"
+}
+
+### ----------------------------------------
+### DELETE USER
+### ----------------------------------------
+DELETE {{baseUrl}}/users/1
+Content-Type: {{contentType}}

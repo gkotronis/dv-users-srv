@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:8000/api
+@contentType = application/json
+
+### ----------------------------------------
+### CREATE ROLE
+### ----------------------------------------
+POST {{baseUrl}}/roles/create
+Content-Type: {{contentType}}
+
+{
+  "name": "Admin",
+  "is_active": 1
+}
+
+### ----------------------------------------
+### LIST ROLES
+### ----------------------------------------
+POST {{baseUrl}}/roles/list
+Content-Type: {{contentType}}
+
+{}
+
+### ----------------------------------------
+### GET ROLE BY ID
+### ----------------------------------------
+GET {{baseUrl}}/roles/1
+Content-Type: {{contentType}}
+
+### ----------------------------------------
+### UPDATE ROLE
+### ----------------------------------------
+POST {{baseUrl}}/roles/update/1
+Content-Type: {{contentType}}
+
+{
+  "name": "Manager",
+  "is_active": 1
+}
+
+### ----------------------------------------
+### DELETE ROLE
+### ----------------------------------------
+POST {{baseUrl}}/roles/delete/1
+Content-Type: {{contentType}}
+
+{}
